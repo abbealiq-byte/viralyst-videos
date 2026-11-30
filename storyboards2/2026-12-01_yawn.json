@@ -1,0 +1,11 @@
+{"title":"Why Yawns Are Contagious","speed":1.08,"scenes":[
+ {"say":"You're about to yawn. And you can't stop it.","clip":"https://videos.pexels.com/video-files/7033439/7033439-hd_1080_1920_24fps.mp4","big":"YOU'RE ABOUT\nTO YAWN","hl":["yawn"],"pause":0.35},
+ {"say":"When you see someone yawn, your brain copies it. Automatically.","clip":"https://videos.pexels.com/video-files/6032135/6032135-hd_1080_2048_25fps.mp4","start":1,"hl":["copies","automatically"]},
+ {"say":"Scientists tested it. Trying not to yawn only makes the urge stronger.","clip":"https://videos.pexels.com/video-files/6658334/6658334-hd_1080_2048_25fps.mp4","start":2,"big":"DON'T FIGHT IT","big_color":"pink","big_at":1.6,"hl":["stronger"]},
+ {"say":"Little kids don't catch yawns at all. It only starts around age four or five.","clip":"https://videos.pexels.com/video-files/12760325/12760325-hd_1080_1920_24fps.mp4","big":"AGE 4–5","big_at":2.4,"hl":["four","five"]},
+ {"say":"Even dogs catch yawns from humans. Especially from their owners.","clip":"https://videos.pexels.com/video-files/36962770/15659454_1080_1920_24fps.mp4","hl":["dogs","owners"]},
+ {"say":"And it spreads faster between friends and family than between strangers.","clip":"https://videos.pexels.com/video-files/9187875/9187875-hd_1080_1920_25fps.mp4","big":"FRIENDS > STRANGERS","big_color":"cyan","big_at":1.0,"hl":["friends","family"]},
+ {"say":"But why does it happen? Scientists still don't fully agree.","clip":"https://videos.pexels.com/video-files/6010950/6010950-hd_1080_1920_25fps.mp4","big":"NOBODY KNOWS\nFOR SURE","big_at":1.4,"hl":["agree"],"pause":0.4},
+ {"say":"Even reading about it works. So, did you just yawn?","clip":"https://videos.pexels.com/video-files/6762654/6762654-hd_1080_1920_25fps.mp4","big":"DID YOU\nJUST YAWN?","big_color":"pink","big_at":1.4,"hl":["yawn"],"hold":1.4}
+],
+"credits":["George Milton","kaboompics","Mizuno K","celal keser","Darina Belonogova","Tima Miroshnichenko"]}
