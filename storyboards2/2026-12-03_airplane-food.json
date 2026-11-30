@@ -1,0 +1,10 @@
+{"title":"Why Airplane Food Tastes So Bland","speed":1.1,"scenes":[
+ {"say":"Airplane food isn't just bad. Your tongue literally stops working up there.","clip":"https://videos.pexels.com/video-files/32654548/13922813_1080_1920_24fps.mp4","big":"YOUR TONGUE\nSTOPS WORKING","hl":["tongue"]},
+ {"say":"The cabin air is drier than most deserts, and that dulls your sense of smell.","clip":"https://videos.pexels.com/video-files/34579678/14652985_1080_1920_30fps.mp4","big":"DRIER THAN\nA DESERT","big_at":1.0,"hl":["drier","smell"]},
+ {"say":"Without smell, most of what we call taste disappears.","clip":"https://videos.pexels.com/video-files/13426753/13426753-hd_1080_1920_25fps.mp4","hl":["taste"]},
+ {"say":"A study for Lufthansa found your taste for salt and sugar drops by about thirty percent in flight.","clip":"https://videos.pexels.com/video-files/13606369/13606369-hd_1080_1920_24fps.mp4","big":"-30%","big_at":2.6,"hl":["thirty","percent"]},
+ {"say":"So airlines add extra salt and spices, just so the food tastes normal.","clip":"https://videos.pexels.com/video-files/40355830/17241895_1080_1920_30fps.mp4","hl":["salt","spices"]},
+ {"say":"And here's the weird part. Lufthansa noticed passengers ordered almost as much tomato juice as beer.","clip":"https://videos.pexels.com/video-files/37119474/15724777_1080_1920_30fps.mp4","big":"TOMATO JUICE?","big_color":"pink","big_at":2.4,"hl":["tomato","juice"]},
+ {"say":"Its savory umami taste seems to survive the altitude. It may even taste better up there.","clip":"https://videos.pexels.com/video-files/7491832/7491832-hd_1080_1920_25fps.mp4","big":"UMAMI SURVIVES","big_color":"cyan","big_at":0.8,"hl":["umami"],"pause":0.4},
+ {"say":"Do you order tomato juice on planes?","clip":"https://videos.pexels.com/video-files/32654548/13922813_1080_1920_24fps.mp4","start":4,"big":"DO YOU?","big_color":"pink","big_at":0.5,"hl":["tomato"],"hold":1.4}
+],"credits":["K","Narli's Journey Book","宇航 钱","Anh Nguyen","Alexandre Henry Alves","Kampus Production"]}

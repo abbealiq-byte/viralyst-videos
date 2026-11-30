@@ -30,15 +30,15 @@ wrinkly fingers, Roman concrete.
 |---|---|---|---|
 | 14 | How Noise-Cancelling Headphones Work | They fight sound with opposite sound | todo |
 | 15 | Why Microwaves Heat Food Unevenly | Standing waves leave cold spots; that's why plates spin | todo |
-| 16 | Why Ice Floats | Water expands when it freezes; if it didn't, lakes freeze solid | todo |
-| 17 | How Touchscreens Know It's Your Finger | Your body conducts electricity; gloves don't | todo |
+| 16 | Why Ice Floats | Water expands when it freezes; if it didn't, lakes freeze solid | done (2026-11-30 v2) |
+| 17 | How Touchscreens Know It's Your Finger | Your body conducts electricity; gloves don't | done (2026-11-30 v2) |
 | 18 | Why Onions Make You Cry | A gas that turns into a mild acid on your eyes | done (2026-11-16 batch) |
 | 19 | How Fireworks Get Their Colors | Different metals burn different colors | todo |
-| 20 | Why Popcorn Pops | Water inside turns to steam until the shell bursts | todo |
+| 20 | Why Popcorn Pops | Water inside turns to steam until the shell bursts | done (2026-11-30 v2) |
 | 21 | How GPS Needs Einstein | Satellite clocks drift without relativity corrections | done (2026-11-10 batch) |
 | 22 | Why Sunsets Are Red | Same reason the sky is blue, longer path | todo |
 | 23 | How Sand Becomes Glass | Melted at extreme heat; lightning can do it too | todo |
-| 24 | Why Your Phone Dies Faster In The Cold | Battery chemistry slows down | todo |
+| 24 | Why Your Phone Dies Faster In The Cold | Battery chemistry slows down | done (2026-11-30 v2) |
 | 25 | How Lie Detectors Actually Work | They measure stress, not lies (debated accuracy) | todo |
 | 26 | How A Plane Stays In The Air | Wing shape and angle push air down | todo |
 
@@ -61,8 +61,8 @@ wrinkly fingers, Roman concrete.
 ## D. Body & mind
 | # | Title | Hook / payoff idea | Status |
 |---|---|---|---|
-| 39 | What Happens If You Never Sleep | The 11-day record and what happened | todo |
-| 40 | Why Airplane Food Tastes So Bland | Altitude and dry air dull taste; tomato juice twist | todo |
+| 39 | What Happens If You Never Sleep | The 11-day record and what happened | done (2026-11-30 v2) |
+| 40 | Why Airplane Food Tastes So Bland | Altitude and dry air dull taste; tomato juice twist | done (2026-11-30 v2) |
 | 41 | Why You Can't Tickle Yourself | Your brain predicts your own touch | done (2026-11-10 batch) |
 | 42 | Why You Get Brain Freeze | Blood vessels react to cold on the palate | done (2026-11-16 batch) |
 | 43 | Why Your Stomach Growls | It happens even when you're not hungry | done (2026-11-23 batch) |
@@ -78,3 +78,8 @@ wrinkly fingers, Roman concrete.
 Metricool free plan = 20 published posts/month (each network counts). Publish via vidIQ instead:
 vidiq_video_upload (raw GitHub URL) -> vidiq_social_post_draft_create (YouTube UCPI4WjYTdcnq1IkVt5mCFOQ + TikTok _00032pYosFBIY720HDiYUR_f_W1cvsSozKq, public, comments on, music confirmed, AI disclosed; set publishAt on EACH destination) -> vidiq_social_post_publish. Free except X.
 Winning filter so far: things the viewer has done and can test right now (fingers 922, voice 564, knuckles 208). War/abstract physics flop.
+
+## Engine v2 (from 2026-11-30)
+storyboards2/*.json -> engine/render2.py on GitHub Actions (render2.yml). Full-screen Pexels B-roll (find via vidiq_find_broll, 1 credit/search, portrait) + word-by-word captions + Kokoro. Sandbox cannot download Pexels; Actions can. Credit photographers in description.
+TikTok: suppressed (0 views) since 2026-11-13, even via vidIQ. Paused. YouTube only, 1/day 18:00.
+vidIQ free: 3 YouTube uploads/day (counted at publish call), resets 09:00 Stockholm.

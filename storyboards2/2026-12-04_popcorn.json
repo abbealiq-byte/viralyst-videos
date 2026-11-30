@@ -1,0 +1,9 @@
+{"title":"Why Popcorn Pops","speed":1.1,"scenes":[
+ {"say":"Every popcorn kernel is a tiny pressure bomb.","clip":"https://videos.pexels.com/video-files/7438480/7438480-hd_1080_1872_30fps.mp4","big":"A TINY\nPRESSURE BOMB","hl":["bomb"]},
+ {"say":"Inside each one, there's a little drop of water, trapped by a super hard shell.","clip":"https://videos.pexels.com/video-files/41028418/17557551_1080_1920_30fps.mp4","start":5,"hl":["water","shell"]},
+ {"say":"Heat it up, and the water turns into steam. But the steam can't get out.","clip":"https://videos.pexels.com/video-files/34416645/14580177_1080_1920_30fps.mp4","big":"STEAM\nTRAPPED","big_at":1.6,"hl":["steam"]},
+ {"say":"The pressure builds, and the starch inside turns soft and gooey.","clip":"https://videos.pexels.com/video-files/41028418/17557551_1080_1920_30fps.mp4","start":20,"hl":["pressure","gooey"]},
+ {"say":"At around one hundred eighty degrees Celsius, the shell finally bursts, and the kernel flips inside out.","clip":"https://videos.pexels.com/video-files/6148577/6148577-hd_1080_1920_30fps.mp4","big":"180°C","big_at":1.8,"hl":["inside","out"]},
+ {"say":"That's why the duds at the bottom don't pop. Their shell leaked, or they were too dry.","clip":"https://videos.pexels.com/video-files/7677668/7677668-hd_1080_1920_25fps.mp4","big":"THE DUDS","big_color":"pink","big_at":0.6,"hl":["duds"],"pause":0.4},
+ {"say":"Team butter, or team caramel?","clip":"https://videos.pexels.com/video-files/7677682/7677682-hd_1080_1920_25fps.mp4","big":"BUTTER\nOR CARAMEL?","big_color":"cyan","big_at":0.3,"hl":["butter","caramel"],"hold":1.4}
+],"credits":["ROMAN ODINTSOV","Raghu_Ranavaya","Sururi Ballıdağ Director","Dharmendra Kumar","Mikhail Nilov"]}

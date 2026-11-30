@@ -1,0 +1,9 @@
+{"title":"Why Your Phone Dies Faster In The Cold","speed":1.1,"scenes":[
+ {"say":"Your phone says forty percent. Then you step outside, and it dies.","clip":"https://videos.pexels.com/video-files/6613061/6613061-hd_1080_1920_25fps.mp4","big":"40% → DEAD","big_color":"pink","hl":["dies"]},
+ {"say":"The battery isn't actually empty. It's just too cold to work.","clip":"https://videos.pexels.com/video-files/15959909/15959909-hd_1080_1920_30fps.mp4","big":"NOT EMPTY","big_at":1.4,"hl":["cold"]},
+ {"say":"Phone batteries run on chemical reactions, with tiny charged particles moving inside.","clip":"https://videos.pexels.com/video-files/10374885/10374885-hd_1080_1920_24fps.mp4","hl":["chemical","reactions"]},
+ {"say":"Cold slows those reactions down, so the battery can't deliver enough power.","clip":"https://videos.pexels.com/video-files/6613073/6613073-hd_1080_1920_25fps.mp4","big":"SLOWED DOWN","big_color":"cyan","big_at":1.0,"hl":["slows"]},
+ {"say":"Apple and Samsung both say their phones work best between zero and thirty-five degrees Celsius.","clip":"https://videos.pexels.com/video-files/6353347/6353347-hd_1080_1920_30fps.mp4","big":"0–35°C","big_at":2.0,"hl":["zero","thirty-five"]},
+ {"say":"The good news? It's temporary. Warm it up, and your charge comes back.","clip":"https://videos.pexels.com/video-files/6381282/6381282-hd_1080_1920_24fps.mp4","big":"IT COMES BACK","big_at":1.6,"hl":["temporary"],"pause":0.4},
+ {"say":"So keep it in an inside pocket. Has your phone ever died in the cold?","clip":"https://videos.pexels.com/video-files/10453696/10453696-hd_1080_2048_25fps.mp4","big":"HAPPENED\nTO YOU?","big_color":"pink","big_at":2.0,"hl":["pocket"],"hold":1.4}
+],"credits":["Pavel Danilyuk","Владимир Высоцкий","RDNE Stock project","Anete Lusina","Liza Summer","Ron Lach"]}

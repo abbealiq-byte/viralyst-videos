@@ -1,0 +1,10 @@
+{"title":"What Happens If You Never Sleep","speed":1.08,"scenes":[
+ {"say":"In 1964, a seventeen-year-old stayed awake for eleven days straight.","clip":"https://videos.pexels.com/video-files/6944076/6944076-hd_1080_2048_25fps.mp4","start":3,"big":"11 DAYS\nNO SLEEP","hl":["eleven","days"]},
+ {"say":"His name was Randy Gardner, and it started as a school science fair project.","clip":"https://videos.pexels.com/video-files/7034348/7034348-hd_1080_1920_25fps.mp4","hl":["science","fair"]},
+ {"say":"Within a few days, his memory started slipping.","clip":"https://videos.pexels.com/video-files/6943535/6943535-hd_1080_2048_25fps.mp4","start":5,"big":"MEMORY: GONE","big_color":"pink","big_at":1.2,"hl":["memory"]},
+ {"say":"By day four, he was having hallucinations.","clip":"https://videos.pexels.com/video-files/6754003/6754003-hd_1080_2048_25fps.mp4","big":"DAY 4","big_at":0.3,"hl":["hallucinations"]},
+ {"say":"By day eleven, he said he snapped at reporters like a brat.","clip":"https://videos.pexels.com/video-files/6951584/6951584-hd_1080_2048_25fps.mp4","start":4,"hl":["brat"]},
+ {"say":"He finished at two hundred sixty-four hours, a world record at the time.","clip":"https://videos.pexels.com/video-files/8322054/8322054-hd_1080_2048_25fps.mp4","big":"264 HOURS","big_at":1.4,"hl":["record"]},
+ {"say":"Guinness later stopped accepting attempts, because it's too dangerous.","clip":"https://videos.pexels.com/video-files/7593905/7593905-hd_1080_1920_24fps.mp4","big":"TOO DANGEROUS","big_color":"pink","big_at":1.6,"hl":["dangerous"],"pause":0.4},
+ {"say":"So, what's the longest you've ever stayed awake?","clip":"https://videos.pexels.com/video-files/7196313/7196313-hd_1080_1920_25fps.mp4","big":"YOUR RECORD?","big_color":"cyan","big_at":0.6,"hl":["longest"],"hold":1.4}
+],"credits":["cottonbro studio","Tima Miroshnichenko","Miriam Alonso","SHVETS production"]}

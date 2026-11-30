@@ -1,0 +1,9 @@
+{"title":"Why Ice Floats","speed":1.1,"scenes":[
+ {"say":"If ice didn't float, there might be no fish in your lakes.","clip":"https://videos.pexels.com/video-files/8676982/8676982-hd_1080_1920_30fps.mp4","big":"NO FISH?","big_color":"pink","hl":["fish"]},
+ {"say":"Almost everything shrinks when it freezes. Solids usually sink in their own liquid.","clip":"https://videos.pexels.com/video-files/8676989/8676989-hd_1080_1920_30fps.mp4","hl":["shrinks","sink"]},
+ {"say":"Water does the opposite. When it freezes, it expands, by about nine percent.","clip":"https://videos.pexels.com/video-files/8676987/8676987-hd_1080_1920_30fps.mp4","big":"+9%","big_at":2.4,"hl":["expands","nine"]},
+ {"say":"The molecules lock into an open, hexagon-shaped pattern, with more empty space than liquid water.","clip":"https://videos.pexels.com/video-files/36274229/15382358_1080_1920_30fps.mp4","big":"MORE\nEMPTY SPACE","big_color":"cyan","big_at":2.0,"hl":["hexagon"]},
+ {"say":"So ice is lighter than water, and it floats. That's why lakes freeze from the top down.","clip":"https://videos.pexels.com/video-files/7127587/7127587-hd_1080_1920_30fps.mp4","big":"TOP DOWN","big_at":3.0,"hl":["floats","top"]},
+ {"say":"The ice works like a lid, keeping the water underneath liquid all winter. So the fish survive.","clip":"https://videos.pexels.com/video-files/10996473/10996473-hd_1080_1920_30fps.mp4","hl":["lid","survive"],"pause":0.4},
+ {"say":"It's also why a frozen water bottle can crack. Have you ever had one explode in the freezer?","clip":"https://videos.pexels.com/video-files/29035027/12552492_1080_1920_30fps.mp4","big":"FREEZER\nDISASTER?","big_color":"pink","big_at":2.2,"hl":["explode"],"hold":1.4}
+],"credits":["Timur Weber","Nidas Kiuberis","Nadezhda Moryak","Peggy Anke","Bayarmaa Natsagdorj"]}

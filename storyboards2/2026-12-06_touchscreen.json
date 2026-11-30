@@ -1,0 +1,9 @@
+{"title":"Why Touchscreens Don't Work With Gloves","speed":1.1,"scenes":[
+ {"say":"In South Korea, people started using sausages to unlock their phones.","clip":"https://videos.pexels.com/video-files/6613061/6613061-hd_1080_1920_25fps.mp4","start":5,"big":"SAUSAGES?!","big_color":"pink","hl":["sausages"]},
+ {"say":"During a freezing winter in 2010, gloves wouldn't work on their screens. One sausage company reportedly saw sales jump forty percent.","clip":"https://videos.pexels.com/video-files/6613073/6613073-hd_1080_1920_25fps.mp4","big":"+40% SALES","big_at":3.4,"hl":["forty","percent"]},
+ {"say":"Here's why. Your phone screen has an invisible grid that holds an electric charge.","clip":"https://videos.pexels.com/video-files/15689201/15689201-hd_1080_1920_24fps.mp4","big":"INVISIBLE GRID","big_color":"cyan","big_at":1.6,"hl":["grid"]},
+ {"say":"Your finger conducts electricity. When you touch the glass, you disturb that charge, and the phone knows exactly where.","clip":"https://videos.pexels.com/video-files/10374888/10374888-hd_1080_1920_24fps.mp4","hl":["conducts","electricity"]},
+ {"say":"Most gloves don't conduct electricity. So to your phone, they're invisible.","clip":"https://videos.pexels.com/video-files/6613136/6613136-hd_1080_1920_25fps.mp4","big":"GLOVES =\nINVISIBLE","big_at":1.4,"hl":["invisible"]},
+ {"say":"But a sausage is full of salty water, which conducts electricity, a lot like your finger.","clip":"https://videos.pexels.com/video-files/5630365/5630365-hd_1080_1920_24fps.mp4","hl":["salty","water"],"pause":0.4},
+ {"say":"Would you use a sausage as a stylus?","clip":"https://videos.pexels.com/video-files/6092718/6092718-hd_1080_1920_30fps.mp4","big":"WOULD YOU?","big_color":"pink","big_at":0.4,"hl":["sausage"],"hold":1.4}
+],"credits":["Pavel Danilyuk","Ali Alcántara","RDNE Stock project","Ono Kosuki","Anna Shvets"]}
