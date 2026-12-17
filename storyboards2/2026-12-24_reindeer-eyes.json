@@ -1,6 +1,6 @@
 {
  "title": "Reindeer Eyes Turn Blue In Winter",
- "speed": 1.1,
+ "speed": 1.15,
  "scenes": [
   {
    "say": "Forget Rudolph's nose. Real reindeer eyes change color with the seasons.",
@@ -77,5 +77,7 @@
   "Fanny Hagan-Södervall",
   "Hatice Baran",
   "Marlon Castor"
- ]
+ ],
+ "hook": "REINDEER EYES\nTURN BLUE",
+ "hook_color": "cyan"
 }

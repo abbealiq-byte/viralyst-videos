@@ -1,6 +1,6 @@
 {
  "title": "How Noise-Cancelling Headphones Work",
- "speed": 1.1,
+ "speed": 1.15,
  "scenes": [
   {
    "say": "Noise-cancelling headphones fight sound with more sound.",
@@ -76,5 +76,7 @@
   "Nicola Narracci",
   "Kateryna Naidenko",
   "cottonbro studio"
- ]
+ ],
+ "hook": "THEY FIGHT SOUND\nWITH SOUND",
+ "hook_color": "yellow"
 }

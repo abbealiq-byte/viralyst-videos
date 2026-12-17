@@ -1,6 +1,6 @@
 {
  "title": "Flamingos Aren't Born Pink",
- "speed": 1.1,
+ "speed": 1.15,
  "scenes": [
   {
    "say": "Flamingos aren't born pink. Their chicks are grey.",
@@ -75,5 +75,7 @@
   "Aniestla",
   "Uğur KAHRAMAN",
   "Adem Albayrak"
- ]
+ ],
+ "hook": "FLAMINGOS ARE\nBORN GREY",
+ "hook_color": "yellow"
 }

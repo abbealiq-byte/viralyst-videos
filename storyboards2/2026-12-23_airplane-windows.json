@@ -1,6 +1,6 @@
 {
  "title": "Why Airplane Windows Are Round",
- "speed": 1.1,
+ "speed": 1.15,
  "scenes": [
   {
    "say": "Airplane windows are round, because square ones helped tear planes apart.",
@@ -78,5 +78,7 @@
   "Altaf Shah",
   "Khaoula ATTAR",
   "Narli's Journey Book"
- ]
+ ],
+ "hook": "SQUARE WINDOWS\nWERE DEADLY",
+ "hook_color": "pink"
 }
