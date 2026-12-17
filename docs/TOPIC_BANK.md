@@ -28,7 +28,7 @@ wrinkly fingers, Roman concrete.
 ## B. How it works
 | # | Title | Hook / payoff idea | Status |
 |---|---|---|---|
-| 14 | How Noise-Cancelling Headphones Work | They fight sound with opposite sound | todo |
+| 14 | How Noise-Cancelling Headphones Work | They fight sound with opposite sound | done (2026-12-22) |
 | 15 | Why Microwaves Heat Food Unevenly | Standing waves leave cold spots; that's why plates spin | todo |
 | 16 | Why Ice Floats | Water expands when it freezes; if it didn't, lakes freeze solid | done (2026-11-30 v2) |
 | 17 | How Touchscreens Know It's Your Finger | Your body conducts electricity; gloves don't | done (2026-11-30 v2) |
@@ -47,7 +47,7 @@ wrinkly fingers, Roman concrete.
 |---|---|---|---|
 | 27 | How Cats Always Land On Their Feet | Righting reflex mid-air | done (2026-11-16 batch) |
 | 28 | The Animal That Can Live Forever | Immortal jellyfish turns back into a baby | done (2026-11-10 batch) |
-| 29 | Why Flamingos Are Pink | They're born grey; it's their food | todo |
+| 29 | Why Flamingos Are Pink | They're born grey; it's their food | done (2026-12-21) |
 | 30 | The Animal That Survived Outer Space | Tardigrades | todo |
 | 31 | How Octopuses Taste With Their Arms | Suckers can taste | todo |
 | 32 | How Owls Turn Their Heads So Far | Extra neck bones and special blood vessels | todo |
@@ -83,3 +83,8 @@ Winning filter so far: things the viewer has done and can test right now (finger
 storyboards2/*.json -> engine/render2.py on GitHub Actions (render2.yml). Full-screen Pexels B-roll (find via vidiq_find_broll, 1 credit/search, portrait) + word-by-word captions + Kokoro. Sandbox cannot download Pexels; Actions can. Credit photographers in description.
 TikTok: suppressed (0 views) since 2026-11-13, even via vidIQ. Paused. YouTube only, 1/day 18:00.
 vidIQ free: 3 YouTube uploads/day (counted at publish call), resets 09:00 Stockholm.
+
+## 2026-12-17: v2 result + Dec 18-24 batch
+v2 style (Dec 1-7) got 458-1183 views each vs 5-30 for most old-style videos. Total channel views 6.3k -> 12.6k.
+Best: touchscreen/sausage (1183), never sleep (1148), phone cold (1085). Weakest: ice floats (458), a textbook fact with no surprise.
+Dec 18-24 (all done): static shock winter, microwave cold spots, see your breath, flamingos born grey (#29), noise-cancelling (#14), airplane windows round, reindeer eyes blue (Christmas Eve).
