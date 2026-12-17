@@ -1,0 +1,87 @@
+{
+ "title": "Why You Get Shocked More In Winter",
+ "speed": 1.1,
+ "scenes": [
+  {
+   "say": "That little zap from a doorknob? It can be over four thousand volts.",
+   "clip": "https://videos.pexels.com/video-files/10186775/10186775-hd_1080_2048_25fps.mp4",
+   "big": "4,000+\nVOLTS",
+   "big_at": 1.6,
+   "hl": [
+    "four",
+    "thousand",
+    "volts"
+   ]
+  },
+  {
+   "say": "Every step on a carpet rubs electrons off the floor and onto you.",
+   "clip": "https://videos.pexels.com/video-files/5937421/5937421-hd_1080_1920_24fps.mp4",
+   "hl": [
+    "electrons"
+   ]
+  },
+  {
+   "say": "Normally, they leak away into the moisture in the air.",
+   "clip": "https://videos.pexels.com/video-files/34906545/14787672_1080_1920_30fps.mp4",
+   "hl": [
+    "moisture"
+   ]
+  },
+  {
+   "say": "But winter air is super dry. And heating it indoors makes it even drier.",
+   "clip": "https://videos.pexels.com/video-files/11120675/11120675-hd_1080_1920_60fps.mp4",
+   "big": "DRY AIR",
+   "big_at": 0.6,
+   "hl": [
+    "dry",
+    "drier"
+   ]
+  },
+  {
+   "say": "So the charge has nowhere to go. It just keeps building up on your body.",
+   "clip": "https://videos.pexels.com/video-files/34906333/14787486_1080_1920_30fps.mp4",
+   "hl": [
+    "building"
+   ]
+  },
+  {
+   "say": "Until you touch metal, and it all jumps at once.",
+   "clip": "https://videos.pexels.com/video-files/7646797/7646797-hd_1080_1920_25fps.mp4",
+   "hl": [
+    "jumps"
+   ]
+  },
+  {
+   "say": "That spark is a tiny lightning bolt, right from your finger.",
+   "clip": "https://videos.pexels.com/video-files/30296083/12988210_1080_1920_30fps.mp4",
+   "big": "MINI\nLIGHTNING",
+   "big_color": "pink",
+   "big_at": 0.5,
+   "hl": [
+    "lightning"
+   ],
+   "pause": 0.4
+  },
+  {
+   "say": "Doorknob, or car door. Which one gets you more?",
+   "clip": "https://videos.pexels.com/video-files/6396117/6396117-hd_1080_1920_25fps.mp4",
+   "hl": [
+    "doorknob",
+    "car"
+   ],
+   "big": "DOORKNOB\nOR CAR DOOR?",
+   "big_color": "cyan",
+   "big_at": 0.3,
+   "hold": 1.4
+  }
+ ],
+ "credits": [
+  "Ron Lach",
+  "Sora Shimazaki",
+  "Nicola Narracci",
+  "Евгений Шухман",
+  "Alena Darmel",
+  "Lenskachakkar",
+  "Pavel Danilyuk"
+ ]
+}

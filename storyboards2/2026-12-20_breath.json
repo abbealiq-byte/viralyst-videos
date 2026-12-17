@@ -1,0 +1,78 @@
+{
+ "title": "Why You Can See Your Breath In The Cold",
+ "speed": 1.1,
+ "scenes": [
+  {
+   "say": "Every time you breathe out in winter, you're making a tiny cloud.",
+   "clip": "https://videos.pexels.com/video-files/3748618/3748618-hd_720_1280_30fps.mp4",
+   "big": "A TINY\nCLOUD",
+   "big_at": 1.4,
+   "hl": [
+    "cloud"
+   ]
+  },
+  {
+   "say": "Your breath is warm, and it's full of water vapor you can't see.",
+   "clip": "https://videos.pexels.com/video-files/5832683/5832683-hd_1080_1920_30fps.mp4",
+   "hl": [
+    "water",
+    "vapor"
+   ]
+  },
+  {
+   "say": "When it hits freezing air, it cools down in a split second.",
+   "clip": "https://videos.pexels.com/video-files/11120675/11120675-hd_1080_1920_60fps.mp4",
+   "start": 4,
+   "hl": [
+    "split",
+    "second"
+   ]
+  },
+  {
+   "say": "Cold air can't hold as much water, so the vapor turns into millions of tiny droplets.",
+   "clip": "https://videos.pexels.com/video-files/11678587/11678587-hd_1080_1920_30fps.mp4",
+   "big": "MILLIONS OF\nDROPLETS",
+   "big_at": 1.8,
+   "hl": [
+    "droplets"
+   ]
+  },
+  {
+   "say": "That's exactly how real clouds form in the sky.",
+   "clip": "https://videos.pexels.com/video-files/33704417/14315462_1080_1920_30fps.mp4",
+   "hl": [
+    "clouds"
+   ]
+  },
+  {
+   "say": "In summer, the warm air just soaks it up, so you see nothing.",
+   "clip": "https://videos.pexels.com/video-files/33705707/14315672_1080_1920_29fps.mp4",
+   "big": "NOTHING",
+   "big_color": "pink",
+   "big_at": 1.6,
+   "hl": [
+    "nothing"
+   ],
+   "pause": 0.4
+  },
+  {
+   "say": "Be honest. As a kid, did you pretend to be a dragon?",
+   "clip": "https://videos.pexels.com/video-files/40449010/17284629_1080_1920_30fps.mp4",
+   "hl": [
+    "dragon"
+   ],
+   "big": "DRAGON\nOR NOT?",
+   "big_color": "cyan",
+   "big_at": 0.3,
+   "hold": 1.4
+  }
+ ],
+ "credits": [
+  "enfantnocta",
+  "Alexander Grey",
+  "Евгений Шухман",
+  "Dmitry Marchenkov",
+  "Larkkid Dung",
+  "Muhammad Junaid"
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "title": "Reindeer Eyes Turn Blue In Winter",
+ "speed": 1.1,
+ "scenes": [
+  {
+   "say": "Forget Rudolph's nose. Real reindeer eyes change color with the seasons.",
+   "clip": "https://videos.pexels.com/video-files/37038558/15691151_1080_1920_60fps.mp4",
+   "big": "THEIR EYES\nCHANGE COLOR",
+   "big_at": 1.4,
+   "hl": [
+    "eyes",
+    "color"
+   ]
+  },
+  {
+   "say": "In summer, the mirror at the back of their eyes is gold.",
+   "clip": "https://videos.pexels.com/video-files/35059523/14851446_1080_1920_30fps.mp4",
+   "big": "GOLD",
+   "big_at": 1.6,
+   "hl": [
+    "gold"
+   ]
+  },
+  {
+   "say": "In winter, it turns deep blue.",
+   "clip": "https://videos.pexels.com/video-files/31373268/13387747_1080_1920_25fps.mp4",
+   "big": "BLUE",
+   "big_color": "cyan",
+   "big_at": 0.8,
+   "hl": [
+    "blue"
+   ]
+  },
+  {
+   "say": "Up in the Arctic, winter means months of darkness and dim twilight.",
+   "clip": "https://videos.pexels.com/video-files/19896931/19896931-hd_1080_1920_60fps.mp4",
+   "hl": [
+    "darkness"
+   ]
+  },
+  {
+   "say": "The blue layer scatters light around inside the eye, so it catches more of it.",
+   "clip": "https://videos.pexels.com/video-files/19003750/19003750-hd_1080_1920_60fps.mp4",
+   "hl": [
+    "scatters",
+    "more"
+   ]
+  },
+  {
+   "say": "They trade sharp vision for seeing in the dark.",
+   "clip": "https://videos.pexels.com/video-files/36837872/15607881_1080_1920_30fps.mp4",
+   "big": "NIGHT\nVISION",
+   "big_color": "pink",
+   "big_at": 0.8,
+   "hl": [
+    "dark"
+   ],
+   "pause": 0.4
+  },
+  {
+   "say": "Gold eyes, or blue eyes?",
+   "clip": "https://videos.pexels.com/video-files/35059420/14851423_1080_1920_30fps.mp4",
+   "hl": [
+    "gold",
+    "blue"
+   ],
+   "big": "GOLD\nOR BLUE?",
+   "big_color": "cyan",
+   "big_at": 0.3,
+   "hold": 1.4
+  }
+ ],
+ "credits": [
+  "Ganimat Pashazade",
+  "Travel with Lenses",
+  "Efrem Efre",
+  "Fanny Hagan-Södervall",
+  "Hatice Baran",
+  "Marlon Castor"
+ ]
+}

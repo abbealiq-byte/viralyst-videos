@@ -1,0 +1,80 @@
+{
+ "title": "How Noise-Cancelling Headphones Work",
+ "speed": 1.1,
+ "scenes": [
+  {
+   "say": "Noise-cancelling headphones fight sound with more sound.",
+   "clip": "https://videos.pexels.com/video-files/7240643/7240643-hd_1080_1920_24fps.mp4",
+   "big": "SOUND\nVS SOUND",
+   "big_at": 0.8,
+   "hl": [
+    "more",
+    "sound"
+   ]
+  },
+  {
+   "say": "Sound is just waves of air pressure, pushing and pulling.",
+   "clip": "https://videos.pexels.com/video-files/39626072/16891365_1080_1920_24fps.mp4",
+   "hl": [
+    "waves",
+    "pushing",
+    "pulling"
+   ]
+  },
+  {
+   "say": "Tiny microphones on the outside listen to the noise around you.",
+   "clip": "https://videos.pexels.com/video-files/5703690/5703690-hd_1080_1920_25fps.mp4",
+   "hl": [
+    "microphones"
+   ]
+  },
+  {
+   "say": "Then a chip makes the exact opposite wave, in a fraction of a second.",
+   "clip": "https://videos.pexels.com/video-files/34551471/14640179_1080_1920_30fps.mp4",
+   "big": "OPPOSITE\nWAVE",
+   "big_at": 1.0,
+   "hl": [
+    "opposite"
+   ]
+  },
+  {
+   "say": "Where a push meets a pull, they cancel out. Silence.",
+   "clip": "https://videos.pexels.com/video-files/16629709/16629709-hd_1080_1920_30fps.mp4",
+   "big": "SILENCE",
+   "big_color": "pink",
+   "big_at": 1.8,
+   "hl": [
+    "silence"
+   ],
+   "pause": 0.4
+  },
+  {
+   "say": "It works best on steady sounds, like engines and traffic. That's why voices still sneak through.",
+   "clip": "https://videos.pexels.com/video-files/10001617/10001617-hd_1080_1920_30fps.mp4",
+   "hl": [
+    "engines",
+    "voices"
+   ]
+  },
+  {
+   "say": "Headphones, or earbuds?",
+   "clip": "https://videos.pexels.com/video-files/6686405/6686405-hd_1080_1920_25fps.mp4",
+   "hl": [
+    "headphones",
+    "earbuds"
+   ],
+   "big": "HEADPHONES\nOR EARBUDS?",
+   "big_color": "cyan",
+   "big_at": 0.3,
+   "hold": 1.4
+  }
+ ],
+ "credits": [
+  "Eren Li",
+  "David Underland",
+  "Tima Miroshnichenko",
+  "Nicola Narracci",
+  "Kateryna Naidenko",
+  "cottonbro studio"
+ ]
+}

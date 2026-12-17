@@ -1,0 +1,82 @@
+{
+ "title": "Why Airplane Windows Are Round",
+ "speed": 1.1,
+ "scenes": [
+  {
+   "say": "Airplane windows are round, because square ones helped tear planes apart.",
+   "clip": "https://videos.pexels.com/video-files/18934517/18934517-hd_1080_1920_60fps.mp4",
+   "big": "NEVER\nSQUARE",
+   "big_at": 0.8,
+   "hl": [
+    "round",
+    "square"
+   ]
+  },
+  {
+   "say": "In 1952, the Comet became the first jet airliner to carry passengers. It had square windows.",
+   "clip": "https://videos.pexels.com/video-files/11642475/11642475-hd_1080_1920_30fps.mp4",
+   "big": "1952",
+   "big_at": 0.4,
+   "hl": [
+    "square"
+   ]
+  },
+  {
+   "say": "Every flight, the cabin is pressurized, and the metal stretches a tiny bit.",
+   "clip": "https://videos.pexels.com/video-files/32654548/13922813_1080_1920_24fps.mp4",
+   "hl": [
+    "stretches"
+   ]
+  },
+  {
+   "say": "And all that stress piles up at sharp corners.",
+   "clip": "https://videos.pexels.com/video-files/18139465/18139465-hd_1080_1920_60fps.mp4",
+   "big": "CORNERS",
+   "big_color": "pink",
+   "big_at": 1.2,
+   "hl": [
+    "corners"
+   ]
+  },
+  {
+   "say": "Flight after flight, tiny cracks grew. In 1954, two Comets broke apart in mid air.",
+   "clip": "https://videos.pexels.com/video-files/11993191/11993191-hd_1080_1920_60fps.mp4",
+   "start": 5,
+   "big": "1954",
+   "big_at": 1.8,
+   "hl": [
+    "cracks",
+    "1954"
+   ]
+  },
+  {
+   "say": "Curved edges spread the stress out evenly. So every airliner since has rounded windows.",
+   "clip": "https://videos.pexels.com/video-files/38965935/16575284_1080_1920_24fps.mp4",
+   "hl": [
+    "curved",
+    "rounded"
+   ],
+   "pause": 0.4
+  },
+  {
+   "say": "Window seat, or aisle seat?",
+   "clip": "https://videos.pexels.com/video-files/34579678/14652985_1080_1920_30fps.mp4",
+   "hl": [
+    "window",
+    "aisle"
+   ],
+   "big": "WINDOW\nOR AISLE?",
+   "big_color": "cyan",
+   "big_at": 0.3,
+   "hold": 1.4
+  }
+ ],
+ "credits": [
+  "CoolPlaces4K JC",
+  "Alireza Akhlaghi",
+  "K",
+  "Altaf Shah",
+  "Khaoula ATTAR",
+  "Narli's Journey Book"
+ ]
+}

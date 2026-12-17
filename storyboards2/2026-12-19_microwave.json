@@ -1,0 +1,84 @@
+{
+ "title": "Why Microwave Food Is Still Cold In The Middle",
+ "speed": 1.1,
+ "scenes": [
+  {
+   "say": "Your microwave heats food in a pattern. That's why one bite burns, and the next is ice cold.",
+   "clip": "https://videos.pexels.com/video-files/9473240/9473240-hd_1080_1920_24fps.mp4",
+   "big": "HOT\nAND COLD",
+   "big_at": 1.2,
+   "hl": [
+    "burns",
+    "ice",
+    "cold"
+   ]
+  },
+  {
+   "say": "Inside, microwaves bounce off the metal walls and stack up into waves that stand still.",
+   "clip": "https://videos.pexels.com/video-files/34231474/14507319_1080_1920_24fps.mp4",
+   "hl": [
+    "bounce",
+    "still"
+   ]
+  },
+  {
+   "say": "Where the waves peak, food gets blasted. In between, almost nothing happens.",
+   "clip": "https://videos.pexels.com/video-files/39638294/16898290_1080_1920_30fps.mp4",
+   "big": "HOT SPOTS",
+   "big_at": 0.5,
+   "hl": [
+    "blasted",
+    "nothing"
+   ]
+  },
+  {
+   "say": "And those hot spots are only about six centimeters apart.",
+   "clip": "https://videos.pexels.com/video-files/7012966/7012966-hd_1080_1350_25fps.mp4",
+   "big": "~6 CM",
+   "big_at": 1.2,
+   "hl": [
+    "six"
+   ]
+  },
+  {
+   "say": "That's why the plate spins. It drags your food through the hot spots.",
+   "clip": "https://videos.pexels.com/video-files/6269000/6269000-hd_1080_2048_25fps.mp4",
+   "hl": [
+    "spins"
+   ]
+  },
+  {
+   "say": "Want proof? Take the plate out, melt a bar of chocolate, and you'll see melted spots in a row.",
+   "clip": "https://videos.pexels.com/video-files/6092573/6092573-hd_1080_2048_30fps.mp4",
+   "big": "TRY IT",
+   "big_color": "pink",
+   "big_at": 0.3,
+   "hl": [
+    "chocolate",
+    "row"
+   ],
+   "pause": 0.4
+  },
+  {
+   "say": "Stir halfway, or just wait it out?",
+   "clip": "https://videos.pexels.com/video-files/41610061/17840295_1080_1920_30fps.mp4",
+   "hl": [
+    "stir",
+    "wait"
+   ],
+   "big": "STIR\nOR WAIT?",
+   "big_color": "cyan",
+   "big_at": 0.3,
+   "hold": 1.4
+  }
+ ],
+ "credits": [
+  "Liliana Drew",
+  "Fernanda Neitzel",
+  "Ummu",
+  "Kapaw",
+  "Masha Glazova",
+  "ROMAN ODINTSOV",
+  "Hoàng Thanh Hòa"
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "title": "Flamingos Aren't Born Pink",
+ "speed": 1.1,
+ "scenes": [
+  {
+   "say": "Flamingos aren't born pink. Their chicks are grey.",
+   "clip": "https://videos.pexels.com/video-files/34746928/14730128_1080_1920_30fps.mp4",
+   "big": "BORN\nGREY",
+   "big_at": 1.2,
+   "hl": [
+    "grey"
+   ]
+  },
+  {
+   "say": "They only turn pink because of what they eat.",
+   "clip": "https://videos.pexels.com/video-files/36208213/15354532_1080_1920_30fps.mp4",
+   "hl": [
+    "eat"
+   ]
+  },
+  {
+   "say": "Tiny algae make pigments called carotenoids. The same stuff that makes carrots orange.",
+   "clip": "https://videos.pexels.com/video-files/29414134/12666131_1080_1920_30fps.mp4",
+   "big": "CAROTENOIDS",
+   "big_at": 1.0,
+   "hl": [
+    "carotenoids",
+    "carrots"
+   ]
+  },
+  {
+   "say": "Brine shrimp eat the algae. Flamingos eat the shrimp, and the pigment ends up in their feathers.",
+   "clip": "https://videos.pexels.com/video-files/32433120/13832887_1080_1920_60fps.mp4",
+   "hl": [
+    "shrimp",
+    "feathers"
+   ]
+  },
+  {
+   "say": "The more they eat, the pinker they get. Stop, and they fade back to pale.",
+   "clip": "https://videos.pexels.com/video-files/34405827/14575669_1080_1920_60fps.mp4",
+   "big": "FADE",
+   "big_color": "pink",
+   "big_at": 2.0,
+   "hl": [
+    "pinker",
+    "pale"
+   ]
+  },
+  {
+   "say": "That's why zoos add pigment to their food.",
+   "clip": "https://videos.pexels.com/video-files/39599824/16880214_1080_1920_50fps.mp4",
+   "hl": [
+    "zoos"
+   ],
+   "pause": 0.4
+  },
+  {
+   "say": "If you were what you eat, what color would you be?",
+   "clip": "https://videos.pexels.com/video-files/19027384/19027384-hd_1080_1920_30fps.mp4",
+   "hl": [
+    "color"
+   ],
+   "big": "WHAT COLOR\nWOULD YOU BE?",
+   "big_color": "cyan",
+   "big_at": 0.3,
+   "hold": 1.4
+  }
+ ],
+ "credits": [
+  "peri",
+  "György Lakatos",
+  "Maximus Mazar",
+  "Bunquer Estudio Creativo",
+  "Aniestla",
+  "Uğur KAHRAMAN",
+  "Adem Albayrak"
+ ]
+}
