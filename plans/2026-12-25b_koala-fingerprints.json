@@ -1,0 +1,64 @@
+{
+ "title": "Koalas Have Fingerprints Like Ours",
+ "hook": "KOALAS HAVE\nOUR FINGERPRINTS",
+ "scenes": [
+  {
+   "say": "Koala fingerprints look almost exactly like yours.",
+   "q": "koala",
+   "hl": [
+    "fingerprints"
+   ]
+  },
+  {
+   "say": "Even under a microscope, experts can barely tell them apart.",
+   "q": "fingerprint scan",
+   "big": "MICROSCOPE",
+   "big_at": 0.6,
+   "hl": [
+    "microscope"
+   ]
+  },
+  {
+   "say": "Apes have fingerprints too, but koalas aren't even close relatives. Our families split around seventy million years ago.",
+   "q": "gorilla",
+   "big": "70 MILLION\nYEARS",
+   "big_at": 2.2,
+   "hl": [
+    "seventy",
+    "million"
+   ]
+  },
+  {
+   "say": "They evolved them on their own, probably for gripping branches and picking the right leaves.",
+   "q": "koala eating eucalyptus",
+   "hl": [
+    "gripping",
+    "leaves"
+   ]
+  },
+  {
+   "say": "So yes, in theory, a koala could leave prints at a crime scene.",
+   "q": "police crime scene tape",
+   "big": "SUSPECT?",
+   "big_color": "pink",
+   "big_at": 1.6,
+   "hl": [
+    "crime"
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "Cute or creepy?",
+   "q": "koala tree",
+   "hl": [
+    "cute",
+    "creepy"
+   ],
+   "big": "CUTE\nOR CREEPY?",
+   "big_color": "cyan",
+   "big_at": 0.3,
+   "hold": 1.4
+  }
+ ],
+ "credits": []
+}

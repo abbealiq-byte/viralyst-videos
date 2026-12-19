@@ -1,0 +1,70 @@
+{
+ "title": "Bubble Wrap Was Supposed To Be Wallpaper",
+ "hook": "BUBBLE WRAP WAS\nWALLPAPER",
+ "scenes": [
+  {
+   "say": "Bubble wrap was never meant for packing. It was meant for your walls.",
+   "q": "bubble wrap popping",
+   "hl": [
+    "walls"
+   ]
+  },
+  {
+   "say": "In 1957, two engineers sealed two shower curtains together, trapping air bubbles inside.",
+   "q": "shower curtain",
+   "big": "1957",
+   "big_at": 0.3,
+   "hl": [
+    "shower",
+    "curtains"
+   ]
+  },
+  {
+   "say": "They tried to sell it as textured wallpaper. Nobody wanted it.",
+   "q": "wallpaper wall interior",
+   "big": "FLOP",
+   "big_color": "pink",
+   "big_at": 1.4,
+   "hl": [
+    "nobody"
+   ]
+  },
+  {
+   "say": "Then they tried greenhouse insulation. Another flop.",
+   "q": "greenhouse plants",
+   "hl": [
+    "greenhouse"
+   ]
+  },
+  {
+   "say": "Finally, they used it to protect a new IBM computer during shipping.",
+   "q": "vintage computer",
+   "big": "IBM",
+   "big_at": 0.8,
+   "hl": [
+    "computer"
+   ]
+  },
+  {
+   "say": "And that's how a failed wallpaper became the most satisfying thing on Earth.",
+   "q": "bubble wrap hands close up",
+   "hl": [
+    "satisfying"
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "Pop them one by one, or twist the whole sheet?",
+   "q": "package box tape",
+   "hl": [
+    "one",
+    "twist"
+   ],
+   "big": "ONE BY ONE\nOR TWIST?",
+   "big_color": "cyan",
+   "big_at": 0.3,
+   "hold": 1.4
+  }
+ ],
+ "credits": []
+}

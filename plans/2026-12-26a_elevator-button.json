@@ -1,0 +1,61 @@
+{
+ "title": "The Elevator Button That Does Nothing",
+ "hook": "THIS BUTTON\nIS (MOSTLY) FAKE",
+ "scenes": [
+  {
+   "say": "That door close button in the elevator? In a lot of elevators, it does nothing right away.",
+   "q": "elevator buttons",
+   "hl": [
+    "nothing"
+   ]
+  },
+  {
+   "say": "In the US, many were set to ignore you, so the doors stay open long enough for everyone to get in.",
+   "q": "elevator doors opening",
+   "hl": [
+    "ignore"
+   ]
+  },
+  {
+   "say": "It's called a placebo button. It makes you feel in control.",
+   "q": "person pressing button",
+   "big": "PLACEBO\nBUTTON",
+   "big_at": 0.4,
+   "hl": [
+    "placebo"
+   ]
+  },
+  {
+   "say": "Some only start working after a few seconds. And firefighters can override it with a key.",
+   "q": "firefighter",
+   "hl": [
+    "seconds",
+    "key"
+   ]
+  },
+  {
+   "say": "Office thermostats and crosswalk buttons pull the same trick.",
+   "q": "thermostat",
+   "big": "SAME TRICK",
+   "big_color": "pink",
+   "big_at": 1.4,
+   "hl": [
+    "thermostats",
+    "crosswalk"
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "Be honest. Are you still going to press it?",
+   "q": "elevator inside",
+   "hl": [
+    "press"
+   ],
+   "big": "STILL\nPRESSING IT?",
+   "big_color": "cyan",
+   "big_at": 0.3,
+   "hold": 1.4
+  }
+ ],
+ "credits": []
+}
