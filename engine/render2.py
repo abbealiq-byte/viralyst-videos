@@ -225,7 +225,7 @@ def render(sb_path, out_mp4):
         bounds = [st + dur*k/nshots for k in range(nshots+1)]
         big = hook if (si == 0 and hook) else sc.get('big')
         big_at = 0.0 if (si == 0 and hook) else sc.get('big_at', 0.05)
-        big_col = sc.get('hook_color', 'yellow') if (si == 0 and hook) else sc.get('big_color', 'yellow')
+        big_col = sb.get('hook_color', 'yellow') if (si == 0 and hook) else sc.get('big_color', 'yellow')
         if big and not (si == 0 and hook): bigs.append(st+big_at)
         for k in range(nshots):
             s0, s1 = bounds[k], bounds[k+1]

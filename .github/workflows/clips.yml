@@ -1,0 +1,41 @@
+name: Pexels clip search
+
+on:
+  push:
+    paths:
+      - "clipsearch/requests/**"
+      - "engine/clipsearch.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: clips
+  cancel-in-progress: false
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Search
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: python engine/clipsearch.py
+      - name: Commit results
+        run: |
+          git config user.name "Viralyst Clips"
+          git config user.email "viralyst@users.noreply.github.com"
+          git add clipsearch/results
+          if git diff --cached --quiet; then
+            echo "Nothing new"
+          else
+            git commit -m "Clip search results [skip ci]"
+            git pull --rebase
+            git push
+          fi
