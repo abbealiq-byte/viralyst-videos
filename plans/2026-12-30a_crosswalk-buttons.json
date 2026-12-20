@@ -1,0 +1,66 @@
+{
+ "title": "The Crosswalk Button Is Fake Too",
+ "hook": "FAKE\nBUTTON #2",
+ "scenes": [
+  {
+   "say": "Remember the fake elevator button? The crosswalk one is worse.",
+   "q": "crosswalk button",
+   "hl": [
+    "elevator",
+    "worse"
+   ]
+  },
+  {
+   "say": "In New York, only about one in ten crosswalk buttons actually does anything.",
+   "q": "new york crosswalk",
+   "hl": [
+    "one",
+    "ten"
+   ],
+   "big": "1 IN 10",
+   "big_at": 0.8,
+   "big_color": "yellow"
+  },
+  {
+   "say": "The lights are timed by computers now, so most buttons got disconnected.",
+   "q": "traffic light city",
+   "hl": [
+    "computers"
+   ],
+   "big": "TIMED",
+   "big_at": 0.6,
+   "big_color": "pink"
+  },
+  {
+   "say": "But the buttons stayed on the poles, because removing them all would cost a fortune.",
+   "q": "city street pole",
+   "hl": [
+    "fortune"
+   ]
+  },
+  {
+   "say": "So people keep pressing them every day, for nothing.",
+   "q": "pedestrians crossing",
+   "hl": [
+    "nothing"
+   ],
+   "big": "FOR NOTHING",
+   "big_at": 0.8,
+   "big_color": "pink",
+   "pause": 0.3
+  },
+  {
+   "say": "Still pressing it, or done?",
+   "q": "crosswalk walking",
+   "hl": [
+    "pressing",
+    "done"
+   ],
+   "big": "STILL PRESSING\nOR DONE?",
+   "big_at": 0.3,
+   "big_color": "cyan",
+   "hold": 1.4
+  }
+ ],
+ "credits": []
+}

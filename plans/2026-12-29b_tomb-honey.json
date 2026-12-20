@@ -1,0 +1,73 @@
+{
+ "title": "The Tomb Honey Myth",
+ "hook": "MYTH:\nTOMB HONEY",
+ "scenes": [
+  {
+   "say": "That famous tomb honey? Nobody ever tasted it.",
+   "q": "honey dripping",
+   "hl": [
+    "tasted"
+   ]
+  },
+  {
+   "say": "You've heard archaeologists found honey in Egyptian tombs, and it was still edible.",
+   "q": "egypt pyramid",
+   "hl": [
+    "egyptian",
+    "tombs"
+   ],
+   "big": "ANCIENT\nEGYPT",
+   "big_at": 0.8,
+   "big_color": "yellow"
+  },
+  {
+   "say": "Honey jars really were found in tombs.",
+   "q": "ancient pottery",
+   "hl": [
+    "found"
+   ]
+  },
+  {
+   "say": "But there's no solid record of anyone actually eating it.",
+   "q": "archaeologist dig",
+   "hl": [
+    "record"
+   ],
+   "big": "NO PROOF",
+   "big_at": 0.8,
+   "big_color": "pink"
+  },
+  {
+   "say": "What's true: sealed honey has so little water and so much acid that bacteria can't grow in it.",
+   "q": "honey jar",
+   "hl": [
+    "water",
+    "acid"
+   ],
+   "big": "NO BACTERIA",
+   "big_at": 1.2,
+   "big_color": "cyan"
+  },
+  {
+   "say": "Kept sealed, it stays good for an incredibly long time.",
+   "q": "honeycomb",
+   "hl": [
+    "sealed"
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "Would you taste it, or no way?",
+   "q": "honey spoon",
+   "hl": [
+    "taste",
+    "way"
+   ],
+   "big": "TASTE IT\nOR NO WAY?",
+   "big_at": 0.3,
+   "big_color": "cyan",
+   "hold": 1.4
+  }
+ ],
+ "credits": []
+}

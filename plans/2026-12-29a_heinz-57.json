@@ -1,0 +1,70 @@
+{
+ "title": "You've Been Opening Ketchup Wrong",
+ "hook": "TAP\nTHE 57",
+ "scenes": [
+  {
+   "say": "You've been opening ketchup wrong.",
+   "q": "ketchup bottle",
+   "hl": [
+    "wrong"
+   ]
+  },
+  {
+   "say": "Look at the neck of a glass Heinz bottle. There's a little 57 on it.",
+   "q": "glass ketchup bottle",
+   "hl": [
+    "57"
+   ],
+   "big": "57",
+   "big_at": 0.9,
+   "big_color": "yellow"
+  },
+  {
+   "say": "That's the sweet spot.",
+   "q": "ketchup close up",
+   "hl": [
+    "sweet",
+    "spot"
+   ]
+  },
+  {
+   "say": "Ketchup gets runnier when it's pushed, so a firm tap right there gets it moving.",
+   "q": "pouring ketchup fries",
+   "hl": [
+    "runnier",
+    "tap"
+   ],
+   "big": "TAP HERE",
+   "big_at": 0.8,
+   "big_color": "pink"
+  },
+  {
+   "say": "Smacking the bottom mostly just squashes it against the glass.",
+   "q": "hand hitting bottle",
+   "hl": [
+    "bottom"
+   ]
+  },
+  {
+   "say": "Tilt the bottle, tap the 57, and it slides right out.",
+   "q": "ketchup on burger",
+   "hl": [
+    "slides"
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "Bottom smack or tap the 57?",
+   "q": "fries ketchup",
+   "hl": [
+    "bottom",
+    "57"
+   ],
+   "big": "SMACK\nOR TAP?",
+   "big_at": 0.3,
+   "big_color": "cyan",
+   "hold": 1.4
+  }
+ ],
+ "credits": []
+}

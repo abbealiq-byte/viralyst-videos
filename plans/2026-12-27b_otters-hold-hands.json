@@ -1,0 +1,74 @@
+{
+ "title": "Sea Otters Hold Hands While They Sleep",
+ "hook": "HOLDING HANDS.\nON PURPOSE.",
+ "scenes": [
+  {
+   "say": "These two are holding hands. On purpose.",
+   "q": "sea otters floating",
+   "hl": [
+    "purpose"
+   ]
+  },
+  {
+   "say": "Sea otters sleep floating on their backs in the ocean.",
+   "q": "sea otter floating back",
+   "hl": [
+    "sleep",
+    "ocean"
+   ]
+  },
+  {
+   "say": "The problem? Currents can carry a sleeping otter far away from its group.",
+   "q": "ocean waves current",
+   "hl": [
+    "far",
+    "away"
+   ],
+   "big": "DRIFT",
+   "big_at": 0.9,
+   "big_color": "pink"
+  },
+  {
+   "say": "So some otters hold paws while they nap, so nobody drifts off alone.",
+   "q": "otters together water",
+   "hl": [
+    "paws"
+   ]
+  },
+  {
+   "say": "Others wrap themselves in seaweed, like a living seatbelt.",
+   "q": "kelp forest",
+   "hl": [
+    "seaweed",
+    "seatbelt"
+   ],
+   "big": "SEATBELT",
+   "big_at": 0.9,
+   "big_color": "yellow"
+  },
+  {
+   "say": "A floating group of otters is even called a raft.",
+   "q": "group sea otters",
+   "hl": [
+    "raft"
+   ],
+   "big": "A RAFT",
+   "big_at": 0.6,
+   "big_color": "cyan",
+   "pause": 0.3
+  },
+  {
+   "say": "Cute or genius?",
+   "q": "sea otter close up",
+   "hl": [
+    "cute",
+    "genius"
+   ],
+   "big": "CUTE\nOR GENIUS?",
+   "big_at": 0.3,
+   "big_color": "cyan",
+   "hold": 1.4
+  }
+ ],
+ "credits": []
+}

@@ -1,0 +1,69 @@
+{
+ "title": "Blue Fireworks Are The Hardest To Make",
+ "hook": "BLUE IS\nTHE HARDEST",
+ "scenes": [
+  {
+   "say": "Tonight, watch for blue fireworks. They're the hardest to make.",
+   "q": "blue fireworks",
+   "hl": [
+    "blue",
+    "hardest"
+   ]
+  },
+  {
+   "say": "Firework colors come from metals. Strontium burns red, barium green, sodium yellow.",
+   "q": "colorful fireworks",
+   "hl": [
+    "strontium",
+    "barium",
+    "sodium"
+   ],
+   "big": "METALS",
+   "big_at": 0.4,
+   "big_color": "yellow"
+  },
+  {
+   "say": "Blue comes from copper. And copper is picky.",
+   "q": "copper metal",
+   "hl": [
+    "copper"
+   ],
+   "big": "COPPER",
+   "big_at": 0.4,
+   "big_color": "cyan"
+  },
+  {
+   "say": "Too cool, and the blue looks weak. Too hot, and the copper breaks down and the blue fades.",
+   "q": "fire flames",
+   "hl": [
+    "weak",
+    "fades"
+   ],
+   "big": "TOO HOT",
+   "big_at": 1.0,
+   "big_color": "pink"
+  },
+  {
+   "say": "So a bright, deep blue is one of the hardest tricks in fireworks.",
+   "q": "firework show night",
+   "hl": [
+    "deep",
+    "blue"
+   ],
+   "pause": 0.3
+  },
+  {
+   "say": "Team red or team blue tonight?",
+   "q": "new year fireworks",
+   "hl": [
+    "red",
+    "blue"
+   ],
+   "big": "RED\nOR BLUE?",
+   "big_at": 0.3,
+   "big_color": "cyan",
+   "hold": 1.4
+  }
+ ],
+ "credits": []
+}

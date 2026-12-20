@@ -1,0 +1,74 @@
+{
+ "title": "Play-Doh Was Wallpaper Cleaner",
+ "hook": "WALLPAPER\nCLEANER?",
+ "scenes": [
+  {
+   "say": "Kids were playing with wallpaper cleaner.",
+   "q": "play dough hands",
+   "hl": [
+    "wallpaper",
+    "cleaner"
+   ]
+  },
+  {
+   "say": "Before Play-Doh was a toy, a company called Kutol sold it to wipe coal soot off walls.",
+   "q": "old house wallpaper",
+   "hl": [
+    "soot"
+   ],
+   "big": "COAL SOOT",
+   "big_at": 0.9,
+   "big_color": "grey"
+  },
+  {
+   "say": "Then homes switched away from coal, and washable wallpaper arrived.",
+   "q": "modern living room",
+   "hl": [
+    "washable"
+   ]
+  },
+  {
+   "say": "Sales collapsed.",
+   "q": "empty shop shelf",
+   "hl": [
+    "collapsed"
+   ],
+   "big": "SALES: 0",
+   "big_at": 0.2,
+   "big_color": "pink"
+  },
+  {
+   "say": "But a nursery school teacher noticed kids loved shaping the putty.",
+   "q": "children crafts classroom",
+   "hl": [
+    "teacher",
+    "shaping"
+   ]
+  },
+  {
+   "say": "In 1956, it was relaunched as a toy. Same stuff, new job.",
+   "q": "colorful play dough",
+   "hl": [
+    "1956",
+    "toy"
+   ],
+   "big": "1956",
+   "big_at": 0.4,
+   "big_color": "yellow",
+   "pause": 0.3
+  },
+  {
+   "say": "Did you ever taste it, or never?",
+   "q": "child playing clay",
+   "hl": [
+    "taste",
+    "never"
+   ],
+   "big": "TASTED IT\nOR NEVER?",
+   "big_at": 0.3,
+   "big_color": "cyan",
+   "hold": 1.4
+  }
+ ],
+ "credits": []
+}

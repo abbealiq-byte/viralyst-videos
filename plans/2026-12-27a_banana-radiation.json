@@ -1,0 +1,65 @@
+{
+ "title": "Your Banana Is Slightly Radioactive",
+ "hook": "RADIOACTIVE\nBANANA",
+ "scenes": [
+  {
+   "say": "Your banana is slightly radioactive.",
+   "q": "banana peeling",
+   "hl": [
+    "radioactive"
+   ]
+  },
+  {
+   "say": "Bananas are full of potassium, and a tiny part of that potassium is naturally radioactive.",
+   "q": "bananas market",
+   "hl": [
+    "potassium"
+   ],
+   "big": "POTASSIUM-40",
+   "big_at": 0.8,
+   "big_color": "yellow"
+  },
+  {
+   "say": "It's called potassium-40, and a sensitive detector can actually pick it up.",
+   "q": "laboratory equipment",
+   "hl": [
+    "detector"
+   ]
+  },
+  {
+   "say": "Scientists even joke about a banana equivalent dose.",
+   "q": "scientist laughing",
+   "hl": [
+    "banana",
+    "dose"
+   ],
+   "big": "BANANA\nDOSE",
+   "big_at": 0.6,
+   "big_color": "pink"
+  },
+  {
+   "say": "But relax. Your own body has the same potassium inside it, and it's completely harmless.",
+   "q": "person eating banana",
+   "hl": [
+    "harmless"
+   ],
+   "big": "HARMLESS",
+   "big_at": 1.0,
+   "big_color": "cyan",
+   "pause": 0.3
+  },
+  {
+   "say": "Still eating it, or switching to apples?",
+   "q": "banana apple",
+   "hl": [
+    "eating",
+    "apples"
+   ],
+   "big": "BANANA\nOR APPLE?",
+   "big_at": 0.3,
+   "big_color": "cyan",
+   "hold": 1.4
+  }
+ ],
+ "credits": []
+}
