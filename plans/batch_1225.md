@@ -17,8 +17,8 @@ Line 1 spoken / on-screen hook text / first visual. Dec 25-26 are already in the
 28 18:00 "Three hearts. Blue blood. One animal." / 3 HEARTS. BLUE BLOOD. / octopus close-up, reveal in line 2
 29 12:00 "You've been opening ketchup wrong." / TAP THE 57 / someone smacking the bottom of a glass bottle
 29 18:00 "That famous tomb honey? Nobody ever tasted it." / MYTH: TOMB HONEY / honey dripping. Payoff: sealed honey really does keep for ages.
-30 12:00 "In New York, 9 out of 10 crosswalk buttons do nothing." / 9 OUT OF 10 = FAKE / finger pressing a crosswalk button
+30 12:00 CALLBACK to the Dec 26 elevator video: "Remember the fake elevator button? The crosswalk one is worse." / FAKE BUTTON #2 / finger pressing a crosswalk button. Line 2 delivers the number: in New York, only about 1 in 10 actually works (2014 NYC DOT). Must still make sense to viewers who missed Dec 26.
 30 18:00 "You're not imagining it. Snow makes the world quieter." / SNOW = SILENCER / quiet snowy street
 31 12:00 "Those colors when you rub your eyes? They have a name." / WHAT ARE THESE? / abstract colour swirl
 31 18:00 "Tonight, watch for blue fireworks. They're the hardest to make." / BLUE IS THE HARDEST / blue firework burst. FACT-CHECK first (copper colorants break down when too hot).
-Open issue: the elevator script (Dec 26, line 5) already mentions crosswalk buttons. Either cut that mention or open Dec 30 as a callback.
+Decided: keep the crosswalk mention in the elevator script (Dec 26, line 5) as the setup; Dec 30 pays it off as a callback.
