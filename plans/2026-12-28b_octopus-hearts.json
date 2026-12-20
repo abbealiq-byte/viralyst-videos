@@ -1,0 +1,77 @@
+{
+ "title": "An Octopus Has Three Hearts",
+ "hook": "3 HEARTS.\nBLUE BLOOD.",
+ "scenes": [
+  {
+   "say": "Three hearts. Blue blood. One animal.",
+   "q": "octopus",
+   "hl": [
+    "three",
+    "blue"
+   ]
+  },
+  {
+   "say": "It's the octopus.",
+   "q": "octopus close up",
+   "hl": [
+    "octopus"
+   ],
+   "big": "OCTOPUS",
+   "big_at": 0.3,
+   "big_color": "cyan"
+  },
+  {
+   "say": "Two hearts pump blood through its gills. The third pumps it to the rest of the body.",
+   "q": "octopus swimming",
+   "hl": [
+    "gills",
+    "third"
+   ],
+   "big": "3 HEARTS",
+   "big_at": 0.9,
+   "big_color": "pink"
+  },
+  {
+   "say": "And that blood is blue, because it carries oxygen with copper instead of iron.",
+   "q": "blue water abstract",
+   "hl": [
+    "copper",
+    "iron"
+   ],
+   "big": "COPPER",
+   "big_at": 0.9,
+   "big_color": "cyan"
+  },
+  {
+   "say": "That copper works better in cold water with little oxygen, where many octopuses live.",
+   "q": "deep sea dark",
+   "hl": [
+    "cold"
+   ]
+  },
+  {
+   "say": "The weirdest part? The main heart stops beating while it swims.",
+   "q": "octopus swimming open water",
+   "hl": [
+    "stops"
+   ],
+   "big": "IT STOPS",
+   "big_at": 0.8,
+   "big_color": "pink",
+   "pause": 0.3
+  },
+  {
+   "say": "Three hearts or a bigger brain?",
+   "q": "octopus tentacles",
+   "hl": [
+    "hearts",
+    "brain"
+   ],
+   "big": "HEARTS\nOR BRAIN?",
+   "big_at": 0.3,
+   "big_color": "cyan",
+   "hold": 1.4
+  }
+ ],
+ "credits": []
+}

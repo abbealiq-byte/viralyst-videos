@@ -1,0 +1,65 @@
+{
+ "title": "Why Snow Makes Everything Quiet",
+ "hook": "SNOW =\nSILENCER",
+ "scenes": [
+  {
+   "say": "You're not imagining it. Snow makes the world quieter.",
+   "q": "quiet snowy street",
+   "hl": [
+    "quieter"
+   ]
+  },
+  {
+   "say": "Fresh snow is mostly air, trapped between the flakes.",
+   "q": "snowflakes falling",
+   "hl": [
+    "air"
+   ],
+   "big": "MOSTLY AIR",
+   "big_at": 0.6,
+   "big_color": "cyan"
+  },
+  {
+   "say": "When sound hits it, those tiny pockets swallow the noise instead of bouncing it back.",
+   "q": "snow covered forest",
+   "hl": [
+    "swallow"
+   ]
+  },
+  {
+   "say": "It works a bit like the foam on the walls of a recording studio.",
+   "q": "recording studio",
+   "hl": [
+    "foam",
+    "studio"
+   ],
+   "big": "STUDIO FOAM",
+   "big_at": 0.8,
+   "big_color": "yellow"
+  },
+  {
+   "say": "But once snow melts and freezes into ice, it does the opposite and makes sound bounce.",
+   "q": "icy road",
+   "hl": [
+    "opposite"
+   ],
+   "big": "ICE = ECHO",
+   "big_at": 0.9,
+   "big_color": "pink",
+   "pause": 0.3
+  },
+  {
+   "say": "Love the snow silence, or find it creepy?",
+   "q": "snow night street lamp",
+   "hl": [
+    "love",
+    "creepy"
+   ],
+   "big": "LOVE IT\nOR CREEPY?",
+   "big_at": 0.3,
+   "big_color": "cyan",
+   "hold": 1.4
+  }
+ ],
+ "credits": []
+}

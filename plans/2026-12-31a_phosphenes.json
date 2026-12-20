@@ -1,0 +1,65 @@
+{
+ "title": "The Colors When You Rub Your Eyes",
+ "hook": "WHAT ARE\nTHESE?",
+ "scenes": [
+  {
+   "say": "Those colors when you rub your eyes? They have a name.",
+   "q": "abstract colorful light",
+   "hl": [
+    "name"
+   ]
+  },
+  {
+   "say": "They're called phosphenes.",
+   "q": "eye close up",
+   "hl": [
+    "phosphenes"
+   ],
+   "big": "PHOSPHENES",
+   "big_at": 0.4,
+   "big_color": "cyan"
+  },
+  {
+   "say": "Your eyes usually only send signals when light hits them.",
+   "q": "eye macro",
+   "hl": [
+    "light"
+   ]
+  },
+  {
+   "say": "But pressing on your eye squeezes the cells at the back, and they fire anyway.",
+   "q": "person rubbing eyes",
+   "hl": [
+    "squeezes",
+    "fire"
+   ],
+   "big": "PRESSURE",
+   "big_at": 0.9,
+   "big_color": "pink"
+  },
+  {
+   "say": "Your brain can't tell the difference, so it shows you light that isn't there.",
+   "q": "colorful abstract pattern",
+   "hl": [
+    "light"
+   ],
+   "big": "FAKE LIGHT",
+   "big_at": 0.9,
+   "big_color": "yellow",
+   "pause": 0.3
+  },
+  {
+   "say": "Do you see colors, or patterns?",
+   "q": "kaleidoscope",
+   "hl": [
+    "colors",
+    "patterns"
+   ],
+   "big": "COLORS\nOR PATTERNS?",
+   "big_at": 0.3,
+   "big_color": "cyan",
+   "hold": 1.4
+  }
+ ],
+ "credits": []
+}
