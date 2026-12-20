@@ -1,16 +1,17 @@
 {
  "title": "Wombats Poop Cubes",
- "hook": "THIS ANIMAL\nPOOPS CUBES",
+ "hook": "100 CUBES\nA DAY",
  "scenes": [
   {
-   "say": "Wombats are the only animals in the world that poop cubes.",
+   "say": "This animal poops up to a hundred cubes a day.",
    "q": "wombat",
    "hl": [
+    "hundred",
     "cubes"
    ]
   },
   {
-   "say": "Not round. Actual cubes, with corners.",
+   "say": "It's the wombat. Not round poop. Actual cubes, with corners.",
    "q": "dice cubes",
    "big": "CUBES",
    "big_at": 0.8,
@@ -34,13 +35,10 @@
    ]
   },
   {
-   "say": "A wombat can make up to a hundred of them a day, and uses them to mark its territory.",
+   "say": "And it uses them to mark its territory.",
    "q": "australia bush",
-   "big": "100 A DAY",
-   "big_color": "pink",
-   "big_at": 1.0,
    "hl": [
-    "hundred"
+    "territory"
    ],
    "pause": 0.3
   },

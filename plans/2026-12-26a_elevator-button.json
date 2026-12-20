@@ -1,19 +1,19 @@
 {
  "title": "The Elevator Button That Does Nothing",
- "hook": "THIS BUTTON\nIS (MOSTLY) FAKE",
+ "hook": "IT'S (MOSTLY)\nFAKE",
  "scenes": [
   {
-   "say": "That door close button in the elevator? In a lot of elevators, it does nothing right away.",
+   "say": "The door close button is often set to ignore you.",
    "q": "elevator buttons",
    "hl": [
-    "nothing"
+    "ignore"
    ]
   },
   {
-   "say": "In the US, many were set to ignore you, so the doors stay open long enough for everyone to get in.",
+   "say": "In the US, many keep the doors open on purpose, so everyone has time to get in.",
    "q": "elevator doors opening",
    "hl": [
-    "ignore"
+    "purpose"
    ]
   },
   {

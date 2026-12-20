@@ -1,12 +1,12 @@
 {
  "title": "Bubble Wrap Was Supposed To Be Wallpaper",
- "hook": "BUBBLE WRAP WAS\nWALLPAPER",
+ "hook": "FAILED\nWALLPAPER",
  "scenes": [
   {
-   "say": "Bubble wrap was never meant for packing. It was meant for your walls.",
+   "say": "You've been popping failed wallpaper.",
    "q": "bubble wrap popping",
    "hl": [
-    "walls"
+    "wallpaper"
    ]
   },
   {

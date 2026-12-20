@@ -1,12 +1,12 @@
 {
  "title": "Koalas Have Fingerprints Like Ours",
- "hook": "KOALAS HAVE\nOUR FINGERPRINTS",
+ "hook": "KOALA\nOR HUMAN?",
  "scenes": [
   {
-   "say": "Koala fingerprints look almost exactly like yours.",
+   "say": "Police could mistake a koala's fingerprint for yours.",
    "q": "koala",
    "hl": [
-    "fingerprints"
+    "police"
    ]
   },
   {
@@ -37,13 +37,13 @@
    ]
   },
   {
-   "say": "So yes, in theory, a koala could leave prints at a crime scene.",
+   "say": "Experts say a koala print could genuinely confuse a crime-scene investigator.",
    "q": "police crime scene tape",
    "big": "SUSPECT?",
    "big_color": "pink",
    "big_at": 1.6,
    "hl": [
-    "crime"
+    "confuse"
    ],
    "pause": 0.3
   },
